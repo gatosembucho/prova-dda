@@ -1,12 +1,16 @@
 import express from 'express';
-import UserController from '../controllers/UserController';
+import TicketController from '../controllers/TicketController';
 
 const route = express.Router();
 
-route
-    .post('/create', UserController.create)
-    .get('/show', UserController.show)
-    .put('/update', UserController.update)
-    .delete('/delete', UserController.delete)
+route.post('/create', TicketController.create)
+route.get('/show', TicketController.show)
+route.get('/show/:id', TicketController.showById)
+route.put('/update/:id', TicketController.update)
+route.delete('/delete/:id', TicketController.delete)
+
+route.patch('/start/:id', TicketController.start)
+route.patch('/finish/:id', TicketController.finish)
+
 
 export default route;

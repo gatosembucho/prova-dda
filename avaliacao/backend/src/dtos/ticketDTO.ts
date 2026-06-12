@@ -1,13 +1,16 @@
-export interface registerUserDto {
-    name: string
-    password: string
-    email: string
-    birth_date: Date
+export interface createTicketDto {
+    title: String 
+    description: String
+    sector: String
+    priority: String
+    status: String
+  
 }
 
-export interface updateUserDto {
-    name: string
-    password: string
-    email: string
-    birth_date: Date
+export interface updateTicketDto {
+    title: String 
+    description: String
+    sector: String
+    priority: String
+    status: String
 }
