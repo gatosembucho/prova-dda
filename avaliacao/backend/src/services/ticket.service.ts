@@ -5,7 +5,7 @@ import { prisma } from "../lib/prisma";
 export const createTicket = async(data: createTicketDto)=>{
     const {  title, description, sector, priority,status } = data;
 
-    return await prisma.ticket.create({
+    return await prisma.ticket({
         data:{
             title: title,
             description: description,  
